@@ -4,7 +4,7 @@
   "description": "Access Scrappa's MCP server for Google, YouTube, Amazon, LinkedIn, Trustpilot, flights, hotels, and more via Model Context Protocol",
   "version": "1.0.0",
   "author": "Marin Delija <hello@marin.sh>",
-  "repository": "https://github.com/userlip/scrappa",
+  "repository": "https://github.com/Scrappa-co/scrappa-skill",
   "license": "MIT",
   "keywords": ["mcp", "search", "google", "youtube", "amazon", "linkedin", "trustpilot", "scrappa"],
   "clawdbot": {

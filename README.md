@@ -14,7 +14,7 @@ clawdbot skills install scrappa
 
 1. Clone this repository to your skills directory:
 ```bash
-git clone https://github.com/userlip/scrappa-skill ~/clawd/skills/scrappa
+git clone https://github.com/Scrappa-co/scrappa-skill ~/clawd/skills/scrappa
 ```
 
 2. Configure your API key:

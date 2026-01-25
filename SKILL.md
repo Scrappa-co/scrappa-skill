@@ -264,4 +264,4 @@ Get item details for item ID 12345
 - [Scrappa Dashboard](https://scrappa.co/dashboard)
 - [Scrappa Documentation](https://scrappa.co/docs)
 - [MCP Integration Guide](https://scrappa.co/docs/mcp-integration)
-- [GitHub Repo](https://github.com/scrappa/scrappa-skill)
+- [GitHub Repo](https://github.com/Scrappa-co/scrappa-skill)
