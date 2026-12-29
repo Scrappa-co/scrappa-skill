@@ -1,6 +1,6 @@
 # Scrappa MCP Skill for Clawdbot
 
-Access 80+ tools for Google, YouTube, Amazon, LinkedIn, Trustpilot, flights, hotels, and more via the Scrappa Model Context Protocol (MCP) server.
+Access 3,000+ API endpoints across 500+ data sources: Google, YouTube, Amazon, LinkedIn, Trustpilot, flights, hotels, and more, via the Scrappa Model Context Protocol (MCP) server.
 
 ## Installation
 
@@ -29,11 +29,23 @@ clawdbot gateway restart
 
 ## Get Your API Key
 
-Sign up at [scrappa.co](https://scrappa.co/dashboard/register) to get your free API key.
+Sign up at [scrappa.co](https://scrappa.co/register?utm_source=github&utm_medium=repo&utm_campaign=scrappa-skill) to get your free API key.
 
 ## Available Tools
 
-See [SKILL.md](./SKILL.md) for complete documentation of all 80+ available tools.
+See [SKILL.md](./SKILL.md) for setup, examples and frequently used endpoints. The MCP server finds every other endpoint with `search-endpoints` and runs it with `call-endpoint`.
+
+## Guides with code examples
+
+Ready curl, Python and Node examples for single APIs:
+
+| Repository | What you get |
+|---|---|
+| [YouTube API](https://github.com/Scrappa-co/youtube-api) | Search, transcripts, comments, channels |
+| [Google Maps API](https://github.com/Scrappa-co/google-maps-api) | Places, reviews, popular times |
+| [Instagram API](https://github.com/Scrappa-co/instagram-api) | Profiles, posts, reels, comments |
+| [Similarweb API](https://github.com/Scrappa-co/similarweb-api) | Website traffic, rank, sources, keywords |
+| [Facebook Ad Library API](https://github.com/Scrappa-co/facebook-ad-library-api) | Meta ads, creatives, EU reach |
 
 ## Publishing
 
