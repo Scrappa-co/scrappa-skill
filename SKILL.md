@@ -5,13 +5,13 @@ description: Access Scrappa's MCP server for Google, YouTube, Amazon, LinkedIn, 
 
 # Scrappa MCP Skill
 
-Access 80+ tools for searching Google, YouTube, Amazon, LinkedIn, Trustpilot, business reviews, flights, hotels, real estate, and more via the Scrappa Model Context Protocol (MCP) server.
+Access 3,000+ API endpoints across 500+ data sources: Google, YouTube, Amazon, LinkedIn, Trustpilot, business reviews, flights, hotels, real estate, and more, via the Scrappa Model Context Protocol (MCP) server.
 
 ## Setup
 
 ### 1. Get Your Scrappa API Key
 
-Sign up for a free account at [scrappa.co](https://scrappa.co/dashboard/register) and get your API key from the dashboard.
+Sign up for a free account at [scrappa.co](https://scrappa.co/register?utm_source=github&utm_medium=repo&utm_campaign=scrappa-skill) and get your API key from the dashboard.
 
 ### 2. Configure in Clawdbot
 
@@ -42,7 +42,9 @@ Or manually edit `~/clawd/config/mcporter.json`:
 clawdbot gateway restart
 ```
 
-## All Available Tools (80+)
+## Frequently Used Endpoints
+
+This is a selection of the 3,000+ endpoints. Find every other endpoint with the tool `search-endpoints` and run it with `call-endpoint`.
 
 ### Google Search & Translation
 
@@ -62,22 +64,20 @@ clawdbot gateway restart
 
 | Tool | Description |
 |------|-------------|
-| `youtube-external-search` | Search videos |
-| `youtube-external-video` | Get full video details |
-| `youtube-external-info` | Basic video metadata |
-| `youtube-external-channel` | Channel profile and stats |
-| `youtube-external-comments` | Fetch video comments |
-| `youtube-external-related` | Get related videos |
-| `youtube-external-chapters` | Extract video chapters |
-| `youtube-external-trending` | Trending videos by category |
-| `youtube-external-suggestions` | Search autocomplete suggestions |
-| `youtube-external-channel-videos` | Channel uploads |
-| `youtube-external-channel-playlists` | Channel playlists |
-| `youtube-external-channel-community` | Channel community posts |
-| `youtube-external-playlist` | Get playlist videos |
-| `youtube-external-health` | Check API status |
-| `youtube-external-proxies` | YouTube Proxies API |
-| `youtube-external-locales` | YouTube Locales API |
+| `youtube-search` | Search videos |
+| `youtube-video` | Get full video details |
+| `youtube-channel` | Channel profile and stats |
+| `youtube-transcript` | Get the transcript with timestamps |
+| `youtube-comments` | Fetch video comments |
+| `youtube-related` | Get related videos |
+| `youtube-chapters` | Extract video chapters |
+| `youtube-trending` | Trending videos by category |
+| `youtube-suggestions` | Search autocomplete suggestions |
+| `youtube-channel-videos` | Channel uploads |
+| `youtube-channel-playlists` | Channel playlists |
+| `youtube-channel-community` | Channel community posts |
+| `youtube-playlist` | Get playlist videos |
+| `youtube-locales` | List supported locales |
 
 ### Amazon
 
@@ -253,15 +253,27 @@ Get item details for item ID 12345
 
 ## Notes
 
-- API key required from [scrappa.co](https://scrappa.co)
+- API key required from [scrappa.co](https://scrappa.co/?utm_source=github&utm_medium=repo&utm_campaign=scrappa-skill)
 - Rate limits apply based on your Scrappa plan
 - Some tools require specific marketplace/country parameters
 - Google search results may have caching delays
 - Flight/hotel searches support various filters and sorting options
 
+## Guides with code examples
+
+Ready curl, Python and Node examples for single APIs:
+
+| Repository | What you get |
+|---|---|
+| [YouTube API](https://github.com/Scrappa-co/youtube-api) | Search, transcripts, comments, channels |
+| [Google Maps API](https://github.com/Scrappa-co/google-maps-api) | Places, reviews, popular times |
+| [Instagram API](https://github.com/Scrappa-co/instagram-api) | Profiles, posts, reels, comments |
+| [Similarweb API](https://github.com/Scrappa-co/similarweb-api) | Website traffic, rank, sources, keywords |
+| [Facebook Ad Library API](https://github.com/Scrappa-co/facebook-ad-library-api) | Meta ads, creatives, EU reach |
+
 ## Links
 
-- [Scrappa Dashboard](https://scrappa.co/dashboard)
-- [Scrappa Documentation](https://scrappa.co/docs)
-- [MCP Integration Guide](https://scrappa.co/docs/mcp-integration)
+- [Scrappa Dashboard](https://scrappa.co/dashboard?utm_source=github&utm_medium=repo&utm_campaign=scrappa-skill)
+- [Scrappa Documentation](https://scrappa.co/docs?utm_source=github&utm_medium=repo&utm_campaign=scrappa-skill)
+- [MCP Integration Guide](https://scrappa.co/docs/mcp-integration?utm_source=github&utm_medium=repo&utm_campaign=scrappa-skill)
 - [GitHub Repo](https://github.com/Scrappa-co/scrappa-skill)
