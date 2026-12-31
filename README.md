@@ -35,6 +35,8 @@ Sign up at [scrappa.co](https://scrappa.co/register?utm_source=github&utm_medium
 
 See [SKILL.md](./SKILL.md) for setup, examples and frequently used endpoints. The MCP server finds every other endpoint with `search-endpoints` and runs it with `call-endpoint`.
 
+Ready workflows: [`website-traffic-check`, `competitor-ad-check`, `local-business-list`, `review-analysis` and `competitor-report`](https://github.com/Scrappa-co/market-research-skills). Install them with `npx skills add Scrappa-co/market-research-skills`.
+
 ## Guides with code examples
 
 Ready curl, Python and Node examples for single APIs:
